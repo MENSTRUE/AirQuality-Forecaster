@@ -40,3 +40,6 @@ Thumbs.db
 
 # Local machine paths
 docs/DATASET_PATHS.txt
+frontend/node_modules/
+frontend/dist/
+.backup_fullstack_*/
