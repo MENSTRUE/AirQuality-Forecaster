@@ -1,0 +1,48 @@
+{
+  "project": "Day45 AirQuality Forecaster",
+  "task": "24-hour ahead PM2.5 forecast",
+  "source_input": "/kaggle/input/datasets/loliwibu/airquality-forecaster-dataset",
+  "source_scenario": "JKT_HOURLY_R00",
+  "source_npz": "/kaggle/input/datasets/loliwibu/airquality-forecaster-dataset/from_downloads_jakarta_pm25_f5510e361e4a/data/jakarta_scenarios/JKT_HOURLY_R00/data.npz",
+  "source_reference": "https://zenodo.org/records/22184702 (verify canonical dataset/version with publisher)",
+  "source_data_types": "mixed OpenAQ observational and CAMS gridded/model products",
+  "model": "hist_gradient_boosting",
+  "unit": "ug/m3",
+  "time_reference": "UTC hourly targets; Asia/Jakarta calendar features",
+  "forecast_origin": "target timestamp minus 24 hours",
+  "lags_hours": [
+    24,
+    48,
+    72,
+    168
+  ],
+  "feature_columns": [
+    "station",
+    "lag24",
+    "lag48",
+    "lag72",
+    "lag168",
+    "hour_sin",
+    "hour_cos",
+    "doy_sin",
+    "doy_cos"
+  ],
+  "inference": "build row for future target time using measured station history through origin (24h prior); reuse preprocessing in joblib; output nonnegative",
+  "baseline_if_champion": "persistence24 means use last available PM2.5 at origin without joblib",
+  "selection": "validation RMSE only",
+  "test": "once after frozen selection",
+  "limitations": [
+    "not official public-health advice",
+    "model/grid nodes not actual independent sensor stations",
+    "source/session disjointness not established",
+    "X_true deliberately not used",
+    "no future measured weather"
+  ],
+  "timestamp_utc": "2026-11-24T11:32:46.370806+00:00",
+  "versions": {
+    "python": "3.13.16",
+    "numpy": "2.1.3",
+    "pandas": "2.3.3",
+    "scikit_learn": "1.6.1"
+  }
+}

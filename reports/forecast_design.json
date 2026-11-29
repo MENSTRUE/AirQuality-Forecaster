@@ -1,0 +1,30 @@
+{
+  "horizon_hours": 24,
+  "forecast_origin": "target_index-24h",
+  "features": [
+    "station",
+    "lag24",
+    "lag48",
+    "lag72",
+    "lag168",
+    "hour_sin",
+    "hour_cos",
+    "doy_sin",
+    "doy_cos"
+  ],
+  "target": "X_obs where obs_mask is true",
+  "lags": [
+    24,
+    48,
+    72,
+    168
+  ],
+  "n_rows": {
+    "train": 88538,
+    "val": 25068,
+    "test": 11940
+  },
+  "splitting": "chronological by target indices from source meta",
+  "known_calendar_timezone": "Asia/Jakarta",
+  "source_nodes_independent": "NOT ESTABLISHED"
+}

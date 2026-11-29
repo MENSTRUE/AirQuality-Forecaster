@@ -1,0 +1,42 @@
+﻿# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.ipynb_checkpoints/
+
+# Raw datasets
+datasets/
+data/
+*.zip
+*.7z
+*.tar
+*.tar.gz
+*.parquet
+*.npz
+*.npy
+
+# Logs and generated caches
+runs/
+wandb/
+mlruns/
+.cache/
+*.log
+
+# Large checkpoints
+*.pt
+*.pth
+*.onnx
+
+# Secrets
+*.pem
+*.key
+
+# OS and editors
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Local machine paths
+docs/DATASET_PATHS.txt

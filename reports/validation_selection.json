@@ -1,0 +1,18 @@
+{
+  "validation": {
+    "persistence24": {
+      "mae": 19.628053665161133,
+      "rmse": 27.73339346854708
+    },
+    "ridge": {
+      "mae": 17.177333438322165,
+      "rmse": 23.231697020513927
+    },
+    "hist_gradient_boosting": {
+      "mae": 16.947793650624238,
+      "rmse": 23.04615421279247
+    }
+  },
+  "champion": "hist_gradient_boosting",
+  "rule": "minimum validation RMSE; break tie by MAE; held-out test not considered"
+}

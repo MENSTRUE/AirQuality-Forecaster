@@ -1,0 +1,56 @@
+{
+  "champion": "hist_gradient_boosting",
+  "test": {
+    "mae": 15.258081723408406,
+    "rmse": 20.428365200073305
+  },
+  "persistence24_test": {
+    "mae": 16.335798263549805,
+    "rmse": 22.810490600715113
+  },
+  "test_samples": 11940,
+  "horizon_hours": 24,
+  "unit": "ug/m3",
+  "per_node": {
+    "0": {
+      "n": 5292,
+      "champion": {
+        "mae": 17.260180365542702,
+        "rmse": 23.13422879291895
+      },
+      "persistence24": {
+        "mae": 18.25990104675293,
+        "rmse": 25.497765536675587
+      }
+    },
+    "1": {
+      "n": 5292,
+      "champion": {
+        "mae": 13.136790871604598,
+        "rmse": 17.53322325978885
+      },
+      "persistence24": {
+        "mae": 14.101775169372559,
+        "rmse": 19.483760233635522
+      }
+    },
+    "6": {
+      "n": 1356,
+      "champion": {
+        "mae": 15.723247780614214,
+        "rmse": 19.652301873099212
+      },
+      "persistence24": {
+        "mae": 17.54529571533203,
+        "rmse": 23.72329913555448
+      }
+    }
+  },
+  "limits": [
+    "mixed OpenAQ and CAMS grid-based data; metrics not exclusively from direct instruments",
+    "source/site independence not demonstrated",
+    "only fully observed target+lags evaluated",
+    "24h horizon using past PM2.5 only; weather context not used",
+    "real-world external validation necessary"
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "scenario": "R00_natural",
+  "source_path": "/kaggle/input/datasets/loliwibu/airquality-forecaster-dataset/from_downloads_jakarta_pm25_f5510e361e4a/data/jakarta_scenarios/JKT_HOURLY_R00/data.npz",
+  "npz_keys": [
+    "X_true",
+    "X_obs",
+    "obs_mask",
+    "alive_mask",
+    "positions",
+    "context",
+    "context_names",
+    "adj_snapshots",
+    "snapshot_steps",
+    "A_static",
+    "node_grade",
+    "X_aux",
+    "context_nodes"
+  ],
+  "nodes": 13,
+  "hours": 35280,
+  "observed_fraction": 0.31800322693179833,
+  "counts_per_node": [
+    35280,
+    35280,
+    11599,
+    14580,
+    1388,
+    8163,
+    4386,
+    8876,
+    8509,
+    127,
+    173,
+    13410,
+    4078
+  ],
+  "train_bounds": [
+    0,
+    24696
+  ],
+  "val_bounds": [
+    24696,
+    29988
+  ],
+  "test_bounds": [
+    29988,
+    35280
+  ],
+  "units": "PM2.5 ug/m3 (verify upstream source documentation)",
+  "mix_of_sources": "OpenAQ + CAMS model/grid (not all physical sensors)",
+  "source_group_independence": "NOT ESTABLISHED",
+  "no_X_true_or_future_weather": "ENFORCED_BY_FEATURES",
+  "X_true_equals_X_obs_documented": true
+}
